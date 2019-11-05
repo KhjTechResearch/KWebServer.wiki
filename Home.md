@@ -1,11 +1,11 @@
-# Chinese documents
+# Chinese documents/中文文档
 
-[main document](https://khjtechresearch.github.io/KWebServer/)
+[Main document/主页](https://khjtechresearch.github.io/KWebServer/)
 
-[reference of KHttpServer and KHttpsServer](https://khjtechresearch.github.io/KWebServer/f_khttpserver.html)
+[reference of KHttp(s)Server/KHttp(s)Server的文档](https://khjtechresearch.github.io/KWebServer/f_khttpserver.html)
 
-[reference of KResponse](https://khjtechresearch.github.io/KWebServer/f_kresponse.html)
+[reference of KResponse]/KResponse的文档(https://khjtechresearch.github.io/KWebServer/f_kresponse.html)
 
-[reference of KRequest](https://khjtechresearch.github.io/KWebServer/f_krequest.html)
+[reference of KRequest/KRequest的文档](https://khjtechresearch.github.io/KWebServer/f_krequest.html)
 
-# document in other language coming soon
+# document in other languages coming soon
